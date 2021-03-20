@@ -1,0 +1,1 @@
+# The GeoCompare Cache
